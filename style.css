@@ -109,6 +109,18 @@ p {
     color: #D6A77A;
 }
 
+.wishlist-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.wishlist-price {
+    font-weight: 700;
+    color: #546863;
+    font-size: 16px;
+}
 
 @media (max-width: 550px) {
     .wishlist-grid {
