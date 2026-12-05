@@ -1,9 +1,3 @@
-/* Temporarily hide Home from navigation */
-nav .nav-home {
-    display: none;
-}
-
-
 /* GENERAL WEBSITE */
 
 body {
@@ -18,34 +12,6 @@ main {
     max-width: 700px;
     margin: 2rem auto;
     padding: 0 1rem;
-}
-
-
-/* NAVIGATION BAR */
-
-nav {
-    display: flex;
-    align-items: center;
-    background: #546863;
-    padding: 1rem;
-}
-
-nav a {
-    color: #FCFCFC;
-    margin-right: 1rem;
-    text-decoration: none;
-    font-family: "Inter Display", sans-serif;
-    font-weight: 700;
-    font-size: 16px;
-}
-
-nav a:hover {
-    color: #D6A77A;
-}
-
-nav .nav-login {
-    margin-left: auto;
-    margin-right: 0;
 }
 
 
@@ -88,6 +54,7 @@ p {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
+    background: #546863
 }
 
 .wishlist-item {
