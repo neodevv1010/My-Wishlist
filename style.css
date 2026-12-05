@@ -120,7 +120,7 @@ p {
     font-weight: 700;
     color: #c70202;
     font-size: 16px;
-    align-self: right;
+    margin-left: 50px;
 }
 
 @media (max-width: 550px) {
