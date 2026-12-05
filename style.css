@@ -123,6 +123,35 @@ p {
     margin-left: 50px;
 }
 
+/*w Update notifications */
+
+.update-notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #FFFFFF;
+    color: #26332E;
+    padding: 15px 22px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    font-weight: 700;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: 0.3s ease;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.update-notification span {
+    color: #43865D;
+    margin-right: 8px;
+}
+
+.update-notification.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 @media (max-width: 550px) {
     .wishlist-grid {
         grid-template-columns: 1fr;
