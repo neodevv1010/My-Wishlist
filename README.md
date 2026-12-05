@@ -1,2 +1,2 @@
 # My-Wishlist
-A Cool little website build  for my wishlist!
+A Cool little website build for my wishlist!
