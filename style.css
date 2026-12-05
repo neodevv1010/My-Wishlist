@@ -40,10 +40,6 @@ p {
 
 /* WISHLIST */
 
-.wishlist {
-    padding: 0 25px;
-}
-
 .wishlist-header {
     text-align: center;
     margin-bottom: 40px;
@@ -58,7 +54,10 @@ p {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
+    margin-left: 25px;
+    margin-right: 25px;
     background: #546863
+    
 }
 
 .wishlist-item {
