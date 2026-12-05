@@ -60,12 +60,15 @@ p {
     
 }
 
+/* Product card */
 .wishlist-item {
     background: #FFFFFF;
     border-radius: 14px;
     overflow: hidden;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
     transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
 }
 
 .wishlist-item:hover {
@@ -81,8 +84,12 @@ p {
     background: #FFFFFF;
 }
 
+/* Product information */
 .wishlist-info {
     padding: 18px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 
@@ -109,18 +116,20 @@ p {
     color: #D6A77A;
 }
 
+/* Link and price */
 .wishlist-footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 15px;
+    margin-top: auto;
+    padding-top: 15px;
 }
+
 
 .wishlist-price {
     font-weight: 700;
-    color: #c70202;
+    color: #b32626;
     font-size: 16px;
-    margin-left: 700px;
 }
 
 /*w Update notifications */
