@@ -118,9 +118,9 @@ p {
 
 .wishlist-price {
     font-weight: 700;
-    color: #202221;
+    color: #b40101;
     font-size: 16px;
-    align-items: right;
+    align-self: right;
 }
 
 @media (max-width: 550px) {
