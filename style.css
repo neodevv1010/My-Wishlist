@@ -116,20 +116,28 @@ p {
     color: #D6A77A;
 }
 
-/* Link and price */
 .wishlist-footer {
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
     margin-top: auto;
     padding-top: 15px;
+    box-sizing: border-box;
 }
 
+.wishlist-footer a {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
 
 .wishlist-price {
     font-weight: 700;
     color: #b32626;
     font-size: 16px;
+    white-space: nowrap;
+    margin-left: auto;
 }
 
 /*w Update notifications */
